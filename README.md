@@ -164,3 +164,5 @@ This project demonstrates:
 
 - Designed to be lightweight and cost-efficient.
 
+
+**Project submission for RAG guided assignment.**
