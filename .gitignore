@@ -1,0 +1,14 @@
+# Python
+python-rag/venv/
+python-rag/__pycache__/
+python-rag/faiss_index/
+python-rag/data.txt
+python-rag/.env
+
+# Node
+express-api/node_modules/
+express-api/.env
+
+# Editor
+.vscode/
+.DS_Store

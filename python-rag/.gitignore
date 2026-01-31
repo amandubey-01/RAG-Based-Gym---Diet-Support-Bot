@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# FAISS index (generated)
+faiss_index/
+
+# Crawled data
+data.txt
+
+# OS / editor junk
+.DS_Store
+.vscode/
